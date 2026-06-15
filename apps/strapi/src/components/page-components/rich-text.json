@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_page_components_rich_texts",
+  "info": {
+    "displayName": "Rich Text (blocks)",
+    "icon": "file",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "blocks",
+      "required": true
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "full-width",
+        "container",
+        "prose"
+      ],
+      "default": "container",
+      "required": true
+    }
+  }
+}

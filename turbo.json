@@ -1,0 +1,44 @@
+{
+  "$schema": "https://v2-7-6.turborepo.dev/schema.json",
+  "ui": "tui",
+  "globalDependencies": [
+    "**/.env",
+    "**/.env.*local"
+  ],
+  "tasks": {
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        "dist/**",
+        ".next/**",
+        "!.next/cache/**"
+      ],
+      "env": [
+        "NODE_ENV",
+        "NEXT_PUBLIC_*",
+        "!NEXT_PUBLIC_GIT_*",
+        "INTERNAL_*",
+        "PREVIEW_SECRET",
+        "STRAPI_*",
+        "TYPESENSE_*",
+        "AWS_*",
+        "HCAPTCHA_*",
+        "SMTP_*",
+        "DATABASE_*",
+        "OPENAI_*",
+        "CLOUDFLARE_*"
+      ]
+    },
+    "lint": {
+      "dependsOn": [
+        "^lint"
+      ]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    }
+  }
+}

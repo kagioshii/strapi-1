@@ -1,0 +1,22 @@
+{
+  "eslint.workingDirectories": [
+    {
+      "mode": "auto"
+    }
+  ],
+  "prettier.prettierPath": "",
+  "cSpell.words": [
+    "Embla",
+    "HCAPTCHA",
+    "langchain",
+    "lightbox",
+    "STRAPI",
+    "TYPESENSE"
+  ],
+  "typescript.preferences.autoImportFileExcludePatterns": [
+    "@radix-ui"
+  ],
+  "i18n-ally.localesPaths": [
+    "apps/web/messages"
+  ]
+}

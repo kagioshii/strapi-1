@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_page_components_galleries",
+  "info": {
+    "displayName": "Gallery",
+    "icon": "landscape",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "slides": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "full-width",
+        "container",
+        "prose"
+      ],
+      "default": "prose",
+      "required": true
+    }
+  }
+}

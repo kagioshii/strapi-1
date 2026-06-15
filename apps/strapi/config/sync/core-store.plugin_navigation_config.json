@@ -1,0 +1,57 @@
+{
+  "key": "plugin_navigation_config",
+  "value": {
+    "additionalFields": [],
+    "contentTypes": [
+      "api::page.page",
+      "api::post-category.post-category",
+      "api::post.post"
+    ],
+    "contentTypesNameFields": {
+      "default": [
+        "title",
+        "subject",
+        "name"
+      ],
+      "api::page.page": [
+        "slug"
+      ],
+      "api::post-category.post-category": [
+        "slug"
+      ],
+      "api::post.post": [
+        "slug"
+      ]
+    },
+    "contentTypesPopulate": {},
+    "defaultContentType": "",
+    "allowedLevels": 2,
+    "gql": {
+      "navigationItemRelated": [
+        "Page",
+        "PostCategory",
+        "Post"
+      ]
+    },
+    "pathDefaultFields": {
+      "api::page.page": [
+        "slug",
+        "title"
+      ],
+      "api::post-category.post-category": [
+        "slug",
+        "title"
+      ],
+      "api::post.post": [
+        "slug",
+        "title"
+      ]
+    },
+    "cascadeMenuAttached": true,
+    "preferCustomContentTypes": true,
+    "isCacheEnabled": false
+  },
+  "type": "object",
+  "environment": null,
+  "tag": null
+}
